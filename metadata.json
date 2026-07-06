@@ -1,0 +1,6 @@
+{
+  "name": "Global Knowledge Portal",
+  "description": "A modern organizational website built as a digital knowledge center for global cooperation and sustainable development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+export const videos = [
+  {
+    id: "v1",
+    title: "Annual Global Summit 2024: Keynote Address",
+    description: "Watch the opening remarks from this year's global summit focusing on resilience and international cooperation.",
+    thumbnail: "https://picsum.photos/seed/video1/1280/720",
+    duration: "45:20",
+    category: "Conferences",
+    href: "/videos/v1",
+  },
+  {
+    id: "v2",
+    title: "Field Report: Water Infrastructure in Sub-Saharan Africa",
+    description: "A detailed look at the impact of newly deployed water purification systems in rural communities.",
+    thumbnail: "https://picsum.photos/seed/video2/640/360",
+    duration: "12:15",
+    category: "Documentary",
+    href: "/videos/v2",
+  },
+  {
+    id: "v3",
+    title: "Understanding the New Trade Policies",
+    description: "An expert panel discussion breaking down the implications of the latest international trade agreements.",
+    thumbnail: "https://picsum.photos/seed/video3/640/360",
+    duration: "28:40",
+    category: "Analysis",
+    href: "/videos/v3",
+  },
+  {
+    id: "v4",
+    title: "Voices from the Frontlines: Climate Adaptation",
+    description: "Hear from community leaders on how they are adapting to changing climate realities.",
+    thumbnail: "https://picsum.photos/seed/video4/640/360",
+    duration: "18:05",
+    category: "Interviews",
+    href: "/videos/v4",
+  },
+];
